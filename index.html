@@ -3,111 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brooke Snader | Technical Sales Executive</title>
+    <title>Brooke Snader | Sales, AI &amp; Workflow Automation</title>
+    <meta name="description" content="Sales professional, U.S. Army veteran, and AI-enabled workflow builder combining 12+ years of sales experience with practical automation, analytics, and AI-assisted application development.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Brooke Snader | Sales, AI &amp; Workflow Automation">
+    <meta property="og:description" content="Sales professional, U.S. Army veteran, and AI-enabled workflow builder combining 12+ years of sales experience with practical automation, analytics, and AI-assisted application development.">
+    <meta property="og:url" content="https://brokenfl.github.io/brooke-snader-portfolio/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Brooke Snader | Sales, AI &amp; Workflow Automation">
+    <meta name="twitter:description" content="12+ years of sales experience combined with practical AI, automation, analytics, and workflow development.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        html { scroll-behavior: smooth; }
         body { font-family: 'Inter', sans-serif; }
         .hero-pattern {
             background-color: #0f172a;
             background-image: radial-gradient(#1e293b 1px, transparent 1px);
             background-size: 30px 30px;
         }
+        .workflow-grid {
+            background-image: linear-gradient(rgba(99, 102, 241, .08) 1px, transparent 1px), linear-gradient(90deg, rgba(99, 102, 241, .08) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .workflow-line { height: 2px; background: linear-gradient(90deg, #818cf8, #22d3ee); }
+        .tag { display: inline-flex; align-items: center; border-radius: 9999px; border: 1px solid #e2e8f0; background: #f8fafc; padding: .35rem .7rem; font-size: .7rem; font-weight: 600; color: #475569; }
+        :focus-visible { outline: 3px solid #67e8f9; outline-offset: 3px; border-radius: .25rem; }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800">
+<body class="bg-slate-50 text-slate-800 antialiased">
 
     <!-- Navigation -->
-    <nav class="bg-white shadow-sm fixed w-full z-50">
+    <nav class="bg-white/95 backdrop-blur shadow-sm fixed w-full z-50" aria-label="Primary navigation">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16">
-                <div class="flex items-center">
-                    <span class="text-xl font-bold text-slate-900 tracking-tight">BROOKE SNADER</span>
-                </div>
-                <div class="flex items-center space-x-6">
-                    <a href="#about" class="text-sm font-medium text-slate-500 hover:text-indigo-600 transition">About</a>
-                    <a href="#work" class="text-sm font-medium text-slate-500 hover:text-indigo-600 transition">Proof of Work</a>
-                    <a href="#contact" class="px-4 py-2 rounded-md bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700 transition">Contact Me</a>
+                <a href="#top" class="flex items-center text-lg sm:text-xl font-bold text-slate-900 tracking-tight" aria-label="Brooke Snader, home">BROOKE SNADER</a>
+                <div class="flex items-center gap-3 sm:gap-6">
+                    <a href="#about" class="hidden sm:inline text-sm font-medium text-slate-500 hover:text-indigo-600 transition">About</a>
+                    <a href="#work" class="text-sm font-medium text-slate-500 hover:text-indigo-600 transition">Projects</a>
+                    <a href="#contact" class="px-3 sm:px-4 py-2 rounded-md bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700 transition">Contact</a>
                 </div>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <header class="hero-pattern pt-32 pb-20 lg:pt-48 lg:pb-32 text-white relative overflow-hidden">
-        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
-            <div class="inline-flex items-center bg-indigo-500/10 border border-indigo-500/20 rounded-full px-3 py-1 mb-6 backdrop-blur-sm">
-                <span class="text-indigo-300 text-xs font-semibold tracking-wide uppercase">Open to Opportunities in SaaS & Enterprise Sales</span>
+    <header id="top" class="hero-pattern pt-32 pb-20 lg:pt-48 lg:pb-32 text-white relative overflow-hidden">
+        <div class="absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-indigo-500/10 to-transparent pointer-events-none"></div>
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <div class="inline-flex items-center bg-indigo-500/10 border border-indigo-400/20 rounded-full px-4 py-1.5 mb-6 backdrop-blur-sm">
+                <span class="text-indigo-200 text-xs font-semibold tracking-[0.18em] uppercase">Sales <span class="text-slate-500 mx-1">•</span> AI <span class="text-slate-500 mx-1">•</span> Workflow Automation</span>
             </div>
-            <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
-                The Technical Seller <br>
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">Who Builds His Own Tools.</span>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                I Sell. I Build.<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">I Improve the Process.</span>
             </h1>
-            <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10">
-                12+ years in High-Stakes Real Estate & Media Sales. <br>
-                Armed with Python automation, Generative AI workflows, and military discipline.
+            <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-8 leading-relaxed">
+                12+ years of sales experience combined with hands-on AI and workflow automation. I build practical tools that turn fragmented data, repetitive tasks, and manual processes into faster, more useful workflows.
+            </p>
+            <p class="text-xs sm:text-sm text-slate-400 font-semibold tracking-wide max-w-4xl mx-auto mb-10 leading-7">
+                $20M+ Personal Sales Volume <span class="text-indigo-400 mx-1">•</span> 12+ Years Sales Experience <span class="text-indigo-400 mx-1">•</span> U.S. Army Veteran <span class="text-indigo-400 mx-1">•</span> AI-Assisted Workflow Builder
             </p>
             <div class="flex justify-center gap-4 flex-wrap">
-                <a href="#work" class="px-8 py-3 rounded-lg bg-indigo-600 font-semibold hover:bg-indigo-500 transition shadow-lg shadow-indigo-500/25">View Portfolio</a>
-                <a href="Brooke_Snader_SaaS_Resume.pdf" download class="px-8 py-3 rounded-lg bg-white text-indigo-900 font-semibold hover:bg-slate-100 transition flex items-center gap-2">
-                    <i class="fas fa-file-download"></i> Download Resume
+                <a href="#work" class="px-8 py-3 rounded-lg bg-indigo-600 font-semibold hover:bg-indigo-500 transition shadow-lg shadow-indigo-500/25">View Projects</a>
+                <a href="Brooke_Snader_Resume.pdf" download class="px-8 py-3 rounded-lg bg-white text-indigo-900 font-semibold hover:bg-slate-100 transition flex items-center gap-2">
+                    <i class="fas fa-file-download" aria-hidden="true"></i> Download Resume
                 </a>
                 <a href="https://www.linkedin.com/in/brooke-snader/" target="_blank" rel="noopener noreferrer" class="px-8 py-3 rounded-lg bg-slate-800 border border-slate-700 font-semibold hover:bg-slate-700 transition flex items-center gap-2">
-                    <i class="fab fa-linkedin"></i> LinkedIn
+                    <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- The "Why Me" Section -->
+    <!-- About + How I Work -->
     <section id="about" class="py-20 bg-white">
-        <div class="max-w-6xl mx-auto px-4">
-            <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-16 items-start">
                 <div>
-                    <h2 class="text-3xl font-bold text-slate-900 mb-6">Not Your Average SDR.</h2>
-                    <div class="space-y-6 text-slate-600">
-                        <p>
-                            Most sales reps wait for leads. <strong class="text-indigo-600">I build engines to find them.</strong>
-                        </p>
-                        <p>
-                            Transitioning from a 10-year career managing <strong>$250M+ in transaction volume</strong> in Palm Beach Luxury Real Estate, I realized the future of sales belongs to those who can leverage technology.
-                        </p>
-                        <p>
-                            I taught myself Python to scrape market data. I mastered Generative AI to automate marketing content. Now, I am bringing that "Revenue Operations" mindset to a Tier-1 SaaS organization.
-                        </p>
-                        <div class="flex gap-4 pt-4">
-                            <div class="flex items-center gap-2 text-sm font-semibold text-slate-800">
-                                <i class="fas fa-check-circle text-green-500"></i> U.S. Army Veteran
-                            </div>
-                            <div class="flex items-center gap-2 text-sm font-semibold text-slate-800">
-                                <i class="fas fa-check-circle text-green-500"></i> Syracuse Newhouse Grad
-                            </div>
+                    <p class="text-xs font-bold text-indigo-600 uppercase tracking-[0.18em] mb-3">About</p>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">Sales Experience.<br>Builder Mentality.</h2>
+                    <div class="space-y-5 text-slate-600 leading-relaxed">
+                        <p>I have spent more than a decade selling in environments where relationships, persistence, organization, and follow-through directly affect revenue — from national media sales to luxury real estate.</p>
+                        <p>Along the way, I became increasingly interested in the systems behind the work. When I find a repetitive process, fragmented data, or an inefficient workflow, my instinct is to figure out how to improve it.</p>
+                        <p>Using AI-assisted development, automation tools, data analysis, and generative AI, I have built applications and workflows for market analytics, billing and invoicing, sales content production, and market intelligence.</p>
+                        <p>I am now looking to bring that combination of sales experience, curiosity, and practical AI fluency into enterprise technology sales.</p>
+                        <div class="flex flex-col sm:flex-row gap-3 sm:gap-5 pt-3">
+                            <div class="flex items-center gap-2 text-sm font-semibold text-slate-800"><i class="fas fa-check-circle text-emerald-500" aria-hidden="true"></i> U.S. Army Veteran</div>
+                            <div class="flex items-center gap-2 text-sm font-semibold text-slate-800"><i class="fas fa-check-circle text-emerald-500" aria-hidden="true"></i> Syracuse Newhouse Graduate</div>
                         </div>
                     </div>
                 </div>
-                <div class="bg-slate-100 rounded-2xl p-8 border border-slate-200">
-                    <h3 class="text-sm font-bold text-slate-400 uppercase tracking-wide mb-4">My Tech Stack</h3>
-                    <div class="grid grid-cols-2 gap-4">
-                        <div class="p-4 bg-white rounded-lg shadow-sm border border-slate-100">
-                            <div class="text-indigo-600 mb-2"><i class="fas fa-code text-2xl"></i></div>
-                            <div class="font-bold text-slate-900">Coding & Automation</div>
-                            <div class="text-xs text-slate-500">Python, Windsurf IDE, Data Scraping</div>
+                <div class="bg-slate-100 rounded-2xl p-6 sm:p-8 border border-slate-200">
+                    <h3 class="text-sm font-bold text-slate-500 uppercase tracking-[0.15em] mb-5">How I Work</h3>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="p-5 bg-white rounded-xl shadow-sm border border-slate-200">
+                            <div class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4"><i class="fas fa-diagram-project" aria-hidden="true"></i></div>
+                            <h4 class="font-bold text-slate-900 mb-2">Workflow Automation</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">AI-assisted application development, process design, Apple Shortcuts, structured data workflows</p>
                         </div>
-                        <div class="p-4 bg-white rounded-lg shadow-sm border border-slate-100">
-                            <div class="text-purple-600 mb-2"><i class="fas fa-robot text-2xl"></i></div>
-                            <div class="text-sm font-bold text-slate-900">Generative AI</div>
-                            <div class="text-xs text-slate-500">Kling, Flux, NanoBanana, ChatGPT, Gemini</div>
+                        <div class="p-5 bg-white rounded-xl shadow-sm border border-slate-200">
+                            <div class="w-10 h-10 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center mb-4"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></div>
+                            <h4 class="font-bold text-slate-900 mb-2">AI &amp; LLMs</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">ChatGPT, Claude/Codex, Gemini, prompt design, AI-assisted development and problem solving</p>
                         </div>
-                        <div class="p-4 bg-white rounded-lg shadow-sm border border-slate-100">
-                            <div class="text-blue-500 mb-2"><i class="fas fa-cloud text-2xl"></i></div>
-                            <div class="font-bold text-slate-900">CRM & Sales Ops</div>
-                            <div class="text-xs text-slate-500">Salesforce, ServiceNow, HubSpot (In Progress)</div>
+                        <div class="p-5 bg-white rounded-xl shadow-sm border border-slate-200">
+                            <div class="w-10 h-10 rounded-lg bg-cyan-50 text-cyan-600 flex items-center justify-center mb-4"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+                            <h4 class="font-bold text-slate-900 mb-2">Data &amp; Analytics</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Python/Pandas workflows, data normalization, market analysis, dashboards, structured research</p>
                         </div>
-                        <div class="p-4 bg-white rounded-lg shadow-sm border border-slate-100">
-                            <div class="text-orange-500 mb-2"><i class="fas fa-video text-2xl"></i></div>
-                            <div class="font-bold text-slate-900">Content Strategy</div>
-                            <div class="text-xs text-slate-500">Wavespeed, FreePik, Final Cut Pro</div>
+                        <div class="p-5 bg-white rounded-xl shadow-sm border border-slate-200">
+                            <div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center mb-4"><i class="fas fa-bullhorn" aria-hidden="true"></i></div>
+                            <h4 class="font-bold text-slate-900 mb-2">Sales &amp; Content Systems</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">CRM workflows, automated marketing production, generative image/video tools, Final Cut Pro</p>
                         </div>
                     </div>
                 </div>
@@ -115,97 +124,176 @@
         </div>
     </section>
 
-    <!-- Portfolio Section -->
+    <!-- Proof of Work -->
     <section id="work" class="py-20 bg-slate-50 border-t border-slate-200">
-        <div class="max-w-6xl mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold text-slate-900 mb-4">Proof of Work</h2>
-                <p class="text-slate-600 max-w-2xl mx-auto">
-                    I don't just talk about technology. I use it to drive efficiency and revenue.
-                    Here are real examples of my workflows.
-                </p>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-14">
+                <p class="text-xs font-bold text-indigo-600 uppercase tracking-[0.18em] mb-3">Selected Projects</p>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Proof of Work</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto leading-relaxed">I learn technology by solving real problems. These are working projects I built to reduce manual work, improve access to information, or accelerate sales and marketing workflows.</p>
             </div>
 
-            <div class="grid md:grid-cols-2 gap-8">
-                
-                <!-- Project 1: The Code (Video Embed) -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 border border-slate-200 flex flex-col">
-                    <!-- Video Container -->
-                    <div class="aspect-video bg-slate-800 w-full relative">
-                        <!-- 
-                            INSTRUCTIONS FOR USER:
-                            1. Go to your Loom video.
-                            2. Click Share -> Embed -> Copy Code.
-                            3. Delete the line below and paste the code.
-                        -->
-                        <iframe src="https://www.loom.com/embed/YOUR_VIDEO_ID" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen class="absolute top-0 left-0 w-full h-full"></iframe>
-                    </div>
-                    
-                    <div class="p-8 flex-1 flex flex-col">
-                        <div class="text-xs font-bold text-indigo-600 uppercase tracking-wide mb-2">Sales Operations</div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Automated Market Analytics Engine</h3>
-                        <p class="text-slate-600 text-sm mb-6 flex-1">
-                            A custom Python script built in **Windsurf** to scrape dispersed real estate data, clean it, and visualize absorption rates. This tool saved my team 10+ hours of manual data entry per week and identified under-priced assets.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Project 2: The AI Documentary (Video Embed) -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 border border-slate-200 flex flex-col">
-                    <!-- Video Container -->
-                    <div class="bg-purple-900 w-full p-4">
-                        <div class="grid gap-4 sm:grid-cols-2">
-                            <div class="aspect-video bg-black/40 w-full relative rounded-lg overflow-hidden">
-                                <iframe src="https://www.youtube.com/embed/1JqZCWl5gHQ?si=SbxKMIImIimer2PL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute top-0 left-0 w-full h-full"></iframe>
+            <div class="grid md:grid-cols-2 gap-7">
+                <!-- Project 1: replace the visual below with a screenshot or demo embed when available. -->
+                <article class="md:col-span-2 bg-white rounded-2xl overflow-hidden shadow-lg border border-indigo-200 grid lg:grid-cols-[1.05fr_0.95fr]">
+                    <div class="workflow-grid min-h-[310px] bg-slate-950 p-7 sm:p-10 flex items-center justify-center relative overflow-hidden" role="img" aria-label="Calendar to billing workflow illustration">
+                        <div class="absolute inset-0 bg-gradient-to-br from-indigo-500/10 via-transparent to-cyan-400/10"></div>
+                        <div class="relative w-full max-w-xl">
+                            <div class="flex items-center justify-between gap-2">
+                                <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl border border-indigo-400/40 bg-slate-900 flex flex-col items-center justify-center text-indigo-300 shadow-xl">
+                                    <i class="far fa-calendar text-xl mb-2" aria-hidden="true"></i><span class="text-[10px] font-semibold uppercase tracking-wider">Calendar</span>
+                                </div>
+                                <div class="workflow-line flex-1"></div>
+                                <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl border border-cyan-400/40 bg-slate-900 flex flex-col items-center justify-center text-cyan-300 shadow-xl">
+                                    <i class="fas fa-table-list text-xl mb-2" aria-hidden="true"></i><span class="text-[10px] font-semibold uppercase tracking-wider">Review</span>
+                                </div>
+                                <div class="workflow-line flex-1"></div>
+                                <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl border border-emerald-400/40 bg-slate-900 flex flex-col items-center justify-center text-emerald-300 shadow-xl">
+                                    <i class="fas fa-file-invoice-dollar text-xl mb-2" aria-hidden="true"></i><span class="text-[10px] font-semibold uppercase tracking-wider">Invoice</span>
+                                </div>
                             </div>
-                            <div class="aspect-video bg-black/40 w-full relative rounded-lg overflow-hidden">
-                                <iframe src="https://www.youtube.com/embed/4Ry2C4sUCDk?si=HvJTH4el18NKXZb0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute top-0 left-0 w-full h-full"></iframe>
-                            </div>
-                            <div class="aspect-video bg-black/40 w-full relative rounded-lg overflow-hidden">
-                                <iframe src="https://www.youtube.com/embed/OPsYYsbiC4w?si=2yyzJDaWkrq6tTDu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute top-0 left-0 w-full h-full"></iframe>
-                            </div>
-                            <div class="aspect-video bg-black/40 w-full relative rounded-lg overflow-hidden">
-                                <iframe src="https://www.youtube.com/embed/ApxEqn_hc-4?si=AiYbU9I-qTo3EyYE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute top-0 left-0 w-full h-full"></iframe>
-                            </div>
-                            <div class="aspect-video bg-black/40 w-full relative rounded-lg overflow-hidden sm:col-span-2">
-                                <iframe src="https://www.youtube.com/embed/IT2LE1Gfwo8?si=_qS8ppFUrVQQYZ1I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute top-0 left-0 w-full h-full"></iframe>
+                            <div class="mt-8 mx-auto max-w-sm rounded-xl border border-slate-700 bg-slate-900/90 px-5 py-4 flex items-center justify-between shadow-2xl">
+                                <div><div class="text-[10px] uppercase tracking-widest text-slate-500 mb-1">Workflow status</div><div class="text-sm font-semibold text-white">Ready for payment tracking</div></div>
+                                <div class="w-9 h-9 rounded-full bg-emerald-400/10 text-emerald-400 flex items-center justify-center"><i class="fas fa-check" aria-hidden="true"></i></div>
                             </div>
                         </div>
                     </div>
-                    
-                    <div class="p-8 flex-1 flex flex-col">
-                        <div class="text-xs font-bold text-purple-600 uppercase tracking-wide mb-2">Generative AI Strategy</div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Palm Beach History: AI-Generated Series</h3>
-                        <p class="text-slate-600 text-sm mb-6 flex-1">
-                            A fully AI-produced historical documentary series. Leveraging **Flux & NanoBanana** for high-fidelity visuals, **Kling** for video generation, and **Wavespeed** for rapid editing. Demonstrates advanced prompt engineering and narrative architecture.
-                        </p>
+                    <div class="p-8 sm:p-10 flex flex-col justify-center">
+                        <div class="text-xs font-bold text-indigo-600 uppercase tracking-[0.16em] mb-3">Workflow Automation</div>
+                        <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">Calendar-to-Billing Application</h3>
+                        <p class="text-slate-600 leading-relaxed mb-7">Built an AI-assisted workflow that converts Apple Calendar appointment data into structured billing, invoice generation, review, finalization, and payment tracking. The system replaces repetitive administrative steps with a consistent end-to-end workflow.</p>
+                        <div class="flex flex-wrap gap-2"><span class="tag">Calendar → Structured Data</span><span class="tag">Invoice Automation</span><span class="tag">Payment Tracking</span><span class="tag">Process Consistency</span></div>
                     </div>
-                </div>
+                </article>
 
+                <!-- Project 2: replace the visual below with a video embed when available. -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 border border-slate-200 flex flex-col">
+                    <div class="workflow-grid bg-slate-900 p-7 min-h-[230px] flex items-center justify-center" role="img" aria-label="Listing to video production workflow illustration">
+                        <div class="w-full max-w-md">
+                            <div class="rounded-xl bg-slate-800 border border-slate-700 p-3 shadow-xl">
+                                <div class="aspect-video rounded-lg bg-gradient-to-br from-indigo-500/30 to-cyan-400/20 flex items-center justify-center relative overflow-hidden">
+                                    <div class="absolute inset-x-5 bottom-5 h-1.5 bg-white/20 rounded-full"><div class="h-full w-3/4 rounded-full bg-cyan-300"></div></div>
+                                    <div class="w-14 h-14 rounded-full bg-white/90 text-indigo-700 flex items-center justify-center"><i class="fas fa-play ml-1" aria-hidden="true"></i></div>
+                                </div>
+                                <div class="flex justify-between items-center pt-3 text-[10px] uppercase tracking-widest text-slate-400"><span>Listing imported</span><span class="text-emerald-400">Hosted</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <div class="text-xs font-bold text-indigo-600 uppercase tracking-[0.14em] mb-2">Sales &amp; Marketing Automation</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">One-Click Listing-to-Video Workflow</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">Developed an automated production workflow that transforms real estate listing data and photography into a finished, hosted property video. The system coordinates AI-assisted content generation, visual production, and publishing to dramatically reduce manual production steps and turnaround time.</p>
+                        <div class="flex flex-wrap gap-2"><span class="tag">Listing Data</span><span class="tag">AI Content Generation</span><span class="tag">Automated Production</span><span class="tag">Hosted Delivery</span></div>
+                    </div>
+                </article>
+
+                <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 border border-slate-200 flex flex-col">
+                    <div class="workflow-grid bg-slate-900 p-7 min-h-[230px] flex items-center justify-center" role="img" aria-label="RE-Stats analytics dashboard illustration">
+                        <div class="w-full max-w-md rounded-xl bg-white p-5 shadow-xl">
+                            <div class="flex items-center justify-between mb-5"><div><div class="w-20 h-2 bg-slate-800 rounded mb-2"></div><div class="w-32 h-1.5 bg-slate-200 rounded"></div></div><div class="w-9 h-9 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center"><i class="fas fa-chart-simple" aria-hidden="true"></i></div></div>
+                            <div class="h-24 flex items-end gap-2 border-b border-slate-200"><div class="w-full h-2/5 bg-indigo-200 rounded-t"></div><div class="w-full h-3/5 bg-indigo-300 rounded-t"></div><div class="w-full h-1/2 bg-indigo-400 rounded-t"></div><div class="w-full h-4/5 bg-indigo-500 rounded-t"></div><div class="w-full h-full bg-cyan-400 rounded-t"></div><div class="w-full h-3/4 bg-cyan-300 rounded-t"></div></div>
+                            <div class="mt-4 grid grid-cols-3 gap-3"><div class="h-8 bg-slate-100 rounded"></div><div class="h-8 bg-slate-100 rounded"></div><div class="h-8 bg-emerald-50 rounded"></div></div>
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <div class="text-xs font-bold text-cyan-600 uppercase tracking-[0.14em] mb-2">Data &amp; Analytics</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">RE-Stats</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">Designed and launched a real estate analytics platform using AI-assisted development to clean, organize, and analyze fragmented market data, creating faster and more actionable market intelligence.</p>
+                        <!-- Add a View Project link here when a verified live RE-Stats URL is available. -->
+                        <div class="flex flex-wrap gap-2"><span class="tag">Data Normalization</span><span class="tag">Market Analytics</span><span class="tag">Decision Support</span><span class="tag">AI-Assisted Development</span></div>
+                    </div>
+                </article>
+
+                <article class="md:col-span-2 bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 border border-slate-200 grid lg:grid-cols-[0.8fr_1.2fr]">
+                    <div class="workflow-grid bg-slate-900 p-8 min-h-[270px] flex items-center justify-center" role="img" aria-label="West Palm Beach new construction research illustration">
+                        <div class="relative w-full max-w-sm h-44 border-b border-indigo-400/40 flex items-end justify-center gap-3 px-5">
+                            <div class="w-12 h-20 rounded-t bg-slate-700 border-t border-x border-slate-600"></div><div class="w-16 h-36 rounded-t bg-indigo-500/50 border-t border-x border-indigo-400/50 relative"><div class="absolute inset-3 grid grid-cols-2 gap-2"><span class="bg-cyan-200/60"></span><span class="bg-cyan-200/30"></span><span class="bg-cyan-200/30"></span><span class="bg-cyan-200/60"></span><span class="bg-cyan-200/60"></span><span class="bg-cyan-200/30"></span></div></div><div class="w-14 h-28 rounded-t bg-slate-700 border-t border-x border-slate-600"></div><div class="w-10 h-16 rounded-t bg-slate-700 border-t border-x border-slate-600"></div>
+                            <div class="absolute top-0 right-1 w-9 h-9 rounded-full bg-cyan-400 text-slate-900 flex items-center justify-center shadow-lg"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+                        </div>
+                    </div>
+                    <div class="p-8 sm:p-10 flex flex-col justify-center">
+                        <div class="text-xs font-bold text-indigo-600 uppercase tracking-[0.14em] mb-2">Market Intelligence</div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3">WPBNewConstruction.com</h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">Researched, structured, and built a public market-intelligence website tracking major new-construction projects across West Palm Beach, consolidating scattered development information into a single accessible resource.</p>
+                        <div class="flex flex-wrap gap-2 mb-7"><span class="tag">Research</span><span class="tag">Structured Data</span><span class="tag">Public Resource</span><span class="tag">Market Intelligence</span></div>
+                        <a href="https://wpbnewconstruction.com" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700 transition">Visit Website <i class="fas fa-arrow-up-right-from-square text-xs" aria-hidden="true"></i></a>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
+    <!-- Sales Foundation -->
+    <section id="experience" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-10">
+                <p class="text-xs font-bold text-indigo-600 uppercase tracking-[0.18em] mb-3">Experience</p>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Sales Foundation</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-5 mb-9">
+                <div class="rounded-2xl border border-slate-200 bg-slate-50 p-7 text-center"><div class="text-4xl font-extrabold text-indigo-600 mb-2">$20M+</div><p class="text-sm font-semibold text-slate-700">Personal Residential Transaction Volume</p></div>
+                <div class="rounded-2xl border border-slate-200 bg-slate-50 p-7 text-center"><div class="text-4xl font-extrabold text-indigo-600 mb-2">12+ Years</div><p class="text-sm font-semibold text-slate-700">Sales Experience Across Media &amp; Real Estate</p></div>
+                <div class="rounded-2xl border border-slate-200 bg-slate-50 p-7 text-center"><div class="text-4xl font-extrabold text-indigo-600 mb-2">$250M+</div><p class="text-sm font-semibold text-slate-700">Volume Supported With Top-Producing Palm Beach Team</p></div>
+            </div>
+            <p class="max-w-4xl mx-auto text-center text-slate-600 leading-relaxed">Before building AI workflows, I built pipelines. My background includes net-new business development at Fox, national account sales at TeleRep, and complex high-value residential transactions at Douglas Elliman. Technology is an extension of how I work — not a replacement for the fundamentals of selling.</p>
+        </div>
+    </section>
+
+    <!-- Creative AI -->
+    <section id="creative-ai" class="py-20 bg-slate-950 text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="max-w-3xl mb-10">
+                <p class="text-xs font-bold text-cyan-400 uppercase tracking-[0.18em] mb-3">Creative Practice</p>
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">Creative AI &amp; Storytelling</h2>
+                <p class="text-slate-400 leading-relaxed">I also use generative AI as a creative production tool, combining research, visual generation, video, editing, and narrative design.</p>
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-700 bg-slate-900 shadow-2xl">
+                <div class="p-4 sm:p-6 bg-purple-950/50">
+                    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <div class="aspect-video bg-black/40 relative rounded-lg overflow-hidden"><iframe loading="lazy" src="https://www.youtube.com/embed/1JqZCWl5gHQ?si=SbxKMIImIimer2PL" title="Palm Beach Confidential historical story, episode 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute inset-0 w-full h-full border-0"></iframe></div>
+                        <div class="aspect-video bg-black/40 relative rounded-lg overflow-hidden"><iframe loading="lazy" src="https://www.youtube.com/embed/4Ry2C4sUCDk?si=HvJTH4el18NKXZb0" title="Palm Beach Confidential historical story, episode 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute inset-0 w-full h-full border-0"></iframe></div>
+                        <div class="aspect-video bg-black/40 relative rounded-lg overflow-hidden"><iframe loading="lazy" src="https://www.youtube.com/embed/OPsYYsbiC4w?si=2yyzJDaWkrq6tTDu" title="Palm Beach Confidential historical story, episode 3" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute inset-0 w-full h-full border-0"></iframe></div>
+                        <div class="aspect-video bg-black/40 relative rounded-lg overflow-hidden"><iframe loading="lazy" src="https://www.youtube.com/embed/ApxEqn_hc-4?si=AiYbU9I-qTo3EyYE" title="Palm Beach Confidential historical story, episode 4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute inset-0 w-full h-full border-0"></iframe></div>
+                        <div class="aspect-video bg-black/40 relative rounded-lg overflow-hidden sm:col-span-2 lg:col-span-2"><iframe loading="lazy" src="https://www.youtube.com/embed/IT2LE1Gfwo8?si=_qS8ppFUrVQQYZ1I" title="Palm Beach Confidential historical story, episode 5" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute inset-0 w-full h-full border-0"></iframe></div>
+                    </div>
+                </div>
+                <div class="p-8 sm:p-10">
+                    <div class="text-xs font-bold text-purple-400 uppercase tracking-[0.16em] mb-2">AI-Assisted Creative Production</div>
+                    <h3 class="text-2xl font-bold mb-3">Palm Beach Confidential — AI-Assisted Historical Storytelling</h3>
+                    <p class="text-slate-400 leading-relaxed">An ongoing historical storytelling project combining research, generative imagery, AI video, editing, and narrative production to bring Palm Beach history to life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership & Service -->
+    <section id="leadership" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-10">
+                <p class="text-xs font-bold text-indigo-600 uppercase tracking-[0.18em] mb-3">Beyond the Work</p>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Leadership &amp; Service</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-5">
+                <div class="rounded-2xl border border-slate-200 p-7"><div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-5"><i class="fas fa-medal" aria-hidden="true"></i></div><h3 class="font-bold text-slate-900 text-lg mb-1">U.S. Army</h3><p class="text-sm font-semibold text-slate-500 mb-3">Sergeant (92G)</p><p class="text-sm text-slate-600 leading-relaxed">Army Commendation Medal <span class="text-slate-300 mx-1">•</span> 2× Army Achievement Medal</p></div>
+                <div class="rounded-2xl border border-slate-200 p-7"><div class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-5"><i class="fas fa-landmark" aria-hidden="true"></i></div><h3 class="font-bold text-slate-900 text-lg mb-1">Palm Beach Board of Realtors</h3><p class="text-sm font-semibold text-slate-500 mb-3">Board of Directors / Government Affairs</p><p class="text-sm text-slate-600 leading-relaxed">Work involving regulatory issues, zoning, development, and industry advocacy.</p></div>
+                <div class="rounded-2xl border border-slate-200 p-7"><div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-5"><i class="fas fa-paw" aria-hidden="true"></i></div><h3 class="font-bold text-slate-900 text-lg mb-1">Big Dog Ranch Rescue</h3><p class="text-sm font-semibold text-slate-500 mb-3">Community Involvement</p></div>
+            </div>
+        </div>
+    </section>
 
     <!-- Footer / Contact -->
     <section id="contact" class="py-20 bg-slate-900 text-white">
         <div class="max-w-4xl mx-auto px-4 text-center">
-            <h2 class="text-3xl font-bold mb-8">Ready to deploy.</h2>
-            <p class="text-slate-400 mb-10 max-w-xl mx-auto">
-                I am currently interviewing for SDR and Sales Operations roles. 
-                Let's discuss how I can bring technical efficiency to your sales pipeline.
-            </p>
-            <div class="flex justify-center gap-6 mb-12">
-                <a href="mailto:brooke.snader@gmail.com" class="text-2xl hover:text-indigo-400 transition"><i class="fas fa-envelope"></i></a>
-                <a href="https://www.linkedin.com/in/brooke-snader/" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-indigo-400 transition"><i class="fab fa-linkedin"></i></a>
-                <a href="#" class="text-2xl hover:text-indigo-400 transition"><i class="fab fa-github"></i></a>
+            <h2 class="text-3xl sm:text-4xl font-bold mb-6">Let's Connect.</h2>
+            <p class="text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">Interested in sales, AI-enabled workflows, automation, or how technology can make work simpler? I would be glad to connect.</p>
+            <div class="flex justify-center gap-4 mb-12">
+                <a href="mailto:brooke.snader@gmail.com" class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center text-xl hover:text-cyan-300 hover:border-cyan-400 transition" aria-label="Email Brooke Snader"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/brooke-snader/" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center text-xl hover:text-cyan-300 hover:border-cyan-400 transition" aria-label="Brooke Snader on LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/BrokenFL" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center text-xl hover:text-cyan-300 hover:border-cyan-400 transition" aria-label="Brooke Snader on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
             </div>
-            <div class="text-sm text-slate-600">
-                &copy; 2026 Brooke Matthew Snader. All rights reserved.
-            </div>
+            <div class="text-sm text-slate-600">&copy; 2026 Brooke Matthew Snader. All rights reserved.</div>
         </div>
     </section>
 
 </body>
 </html>
-
